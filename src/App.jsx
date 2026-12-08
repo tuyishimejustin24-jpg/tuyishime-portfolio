@@ -1,5 +1,5 @@
+import { useState, useEffect } from "react";
 
-import { useState } from "react";
 import {
   Code2,
   Mail,
@@ -17,6 +17,9 @@ import {
 } from "lucide-react";
 
 import profileImage from "./assets/profile.jpg";
+import profileImage2 from "./assets/profile2.jpg";
+import profileImage3 from "./assets/profile3.jpg";
+
 import {
   FaFacebookF,
   FaGithub,
@@ -24,9 +27,9 @@ import {
   FaWhatsapp,
   FaTiktok,
 } from "react-icons/fa";
+
 import { FaXTwitter } from "react-icons/fa6";
 import thierryLogo from "./assets/thierry-logo.png";
-
 const skills = [
   "HTML5",
   "CSS3",
@@ -59,6 +62,21 @@ const projects = [
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
+
+  const profileImages = [
+    profileImage,
+    profileImage2,
+    profileImage3,
+  ];
+
+  const [currentImage, setCurrentImage] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentImage((previous) => (previous + 1) % profileImages.length);
+    }, 2000);
+    return () => clearInterval(interval);
+  }, []);
 
   const closeMenu = () => setMenuOpen(false);
 
@@ -164,7 +182,8 @@ function App() {
             <div className="hero-image-wrapper">
               <div className="hero-image-background"></div>
               <img
-                src={profileImage}
+                key={currentImage}
+                src={profileImages[currentImage]}
                 alt="Tuyishime Justin"
                 className="profile-image"
               />

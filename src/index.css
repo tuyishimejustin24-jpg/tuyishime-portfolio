@@ -312,14 +312,41 @@ button {
 }
 
 
-.hero-image-background {
+.hero-image-background::before {
+  content: "";
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  inset: -25px;
+  border: 3px dashed #86efac;
   border-radius: 50%;
-  background: linear-gradient(135deg, #2876db, #8bbcff);
-   box-shadow: 0 0 35px rgba(134, 239, 172, 0.25);
+  animation: orbit 10s linear infinite;
+}
+
+.hero-image-background::after {
+  content: "";
+  position: absolute;
+  inset: -35px;
+  border-radius: 50%;
+  border: 8px solid transparent;
+
+  border-top-color: red;
+  border-right-color: orange;
+  border-bottom-color: #00c853;
+  border-left-color: #2876db;
+
+  box-shadow:
+    0 0 12px red,
+    0 0 20px #2876db;
+
+  animation: orbit 10s linear infinite;
+}
+
+@keyframes orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .profile-image {
@@ -331,6 +358,19 @@ button {
   object-position: center 20%;
   border-radius: 50%;
   border: 7px solid #86efac;
+  animation: rotatePhoto 1s ease-in-out;
+}
+
+@keyframes rotatePhoto {
+  from {
+    opacity: 0;
+    transform: rotate(-180deg) scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
 }
 .floating-card {
   position: absolute;
