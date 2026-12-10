@@ -1016,3 +1016,130 @@ button {
     padding: 11px;
   }
 }
+
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  position: relative;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-item svg,
+.nav-cv svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Individual colors */
+.nav-home { color: #2876db; }
+.nav-about { color: #16a34a; }
+.nav-experience { color: #9333ea; }
+.nav-projects { color: #ea580c; }
+.nav-contact { color: #0891b2; }
+
+.nav-cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #16a34a;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+/* Underline animation */
+.nav-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0;
+  height: 3px;
+  border-radius: 5px;
+  background: currentColor;
+  transition: width 0.3s ease;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+.nav-item:hover,
+.nav-cv:hover {
+  filter: brightness(0.85);
+}
+
+.nav-cv:hover svg {
+  transform: translateY(-3px);
+}
+
+/* 2334 */
+.nav-links .nav-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links .nav-item svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.nav-links .nav-home {
+  color: #2876db !important;
+}
+
+.nav-links .nav-about {
+  color: #16a34a !important;
+}
+
+.nav-links .nav-experience {
+  color: #9333ea !important;
+}
+
+.nav-links .nav-projects {
+  color: #ea580c !important;
+}
+
+.nav-links .nav-contact {
+  color: #0891b2 !important;
+}
+
+.nav-links .nav-cv {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: white !important;
+  background: #2876db !important;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.nav-links .nav-cv span {
+  display: inline !important;
+  color: white !important;
+}
+
+.nav-links .nav-cv svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}

@@ -14,6 +14,9 @@ import {
   GraduationCap,
   Laptop,
   Sparkles,
+  House,
+  UserRound,
+  FolderGit2,
 } from "lucide-react";
 
 import profileImage from "./assets/profile.jpg";
@@ -92,37 +95,49 @@ function App() {
     />
      </a>
 
-          <button
-            className="menu-toggle"
-            onClick={() => setMenuOpen(!menuOpen)}
-            aria-label="Toggle navigation"
-          >
-            {menuOpen ? <X /> : <Menu />}
-          </button>
+    
 
-          <nav className={`nav-links ${menuOpen ? "active" : ""}`}>
-            {["Home", "About", "Experience", "Projects", "Contact"].map(
-              (item) => (
-                <a
-                  key={item}
-                  href={`#${item.toLowerCase()}`}
-                  onClick={closeMenu}
-                >
-                  {item}
-                </a>
-              )
-            )}
-            <a
-              href="/cv.pdf"
-              className="nav-cv"
-              download
-              onClick={closeMenu}
-            >
-              Download My CV
-            </a>
-          </nav>
-        </div>
-      </header>
+<button
+  className="menu-toggle"
+  onClick={() => setMenuOpen(!menuOpen)}
+  aria-label="Toggle navigation"
+>
+  {menuOpen ? <X /> : <Menu />}
+</button>
+
+<nav className={`nav-links ${menuOpen ? "active" : ""}`}>
+  {[
+    { name: "Home", icon: <House />, color: "home" },
+    { name: "About", icon: <UserRound />, color: "about" },
+    { name: "Experience", icon: <BriefcaseBusiness />, color: "experience" },
+    { name: "Projects", icon: <FolderGit2 />, color: "projects" },
+    { name: "Contact", icon: <Mail />, color: "contact" },
+  ].map((item) => (
+    <a
+      key={item.name}
+      href={`#${item.name.toLowerCase()}`}
+      onClick={closeMenu}
+      className={`nav-item nav-${item.color}`}
+    >
+      {item.icon}
+      <span>{item.name}</span>
+    </a>
+  ))}
+
+  <a
+    href="/cv.pdf"
+    className="nav-cv"
+    download
+    onClick={closeMenu}
+  >
+    <Download size={18} />
+    <span>Download My CV</span>
+  </a>
+</nav>
+</div>
+</header>
+
+
 
       <main>
         <section className="hero section" id="home">
