@@ -124,14 +124,15 @@ function App() {
     </a>
   ))}
 
-  <a
-    href="/cv.pdf"
-    className="nav-cv"
-    download
-    onClick={closeMenu}
-  >
-    <Download size={18} />
-    <span>Download My CV</span>
+ <a
+  href="/cv.pdf"
+  className="nav-cv"
+  target="_blank"
+  rel="noopener noreferrer"
+  onClick={closeMenu}
+>
+  <Download size={18} />
+  <span>Download My CV</span>
   </a>
 </nav>
 </div>
