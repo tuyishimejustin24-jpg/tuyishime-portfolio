@@ -50,7 +50,7 @@ button {
 
 .header {
   width: 100%;
-  background: rgba(255, 255, 255, 0.97);
+  background: #000000;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -1142,4 +1142,37 @@ button {
   width: 18px;
   height: 18px;
   flex-shrink: 0;
+}
+
+/* Social Media Brand Colors */
+.social-links a[aria-label="GitHub"] {
+  color: #000000;
+}
+
+.social-links a[aria-label="LinkedIn"] {
+  color: #0A66C2;
+}
+
+.social-links a[aria-label="Email"] {
+  color: #EA4335;
+}
+
+.social-links a:hover {
+  transform: translateY(-3px);
+  transition: 0.3s ease;
+}
+
+.social-links a[aria-label="Gmail"] {
+  color: #EA4335;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.about-content > div:last-child {
+  flex: 1;
+  min-width: 0;
 }

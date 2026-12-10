@@ -19,6 +19,7 @@ import {
   FolderGit2,
 } from "lucide-react";
 
+
 import profileImage from "./assets/profile.jpg";
 import profileImage2 from "./assets/profile2.jpg";
 import profileImage3 from "./assets/profile3.jpg";
@@ -29,10 +30,16 @@ import {
   FaInstagram,
   FaWhatsapp,
   FaTiktok,
+  FaLinkedin,
+
 } from "react-icons/fa";
+import { SiGmail } from "react-icons/si";
+
+
 
 import { FaXTwitter } from "react-icons/fa6";
 import thierryLogo from "./assets/thierry-logo.png";
+import SolarSystem from "./components/SolarSystem";
 const skills = [
   "HTML5",
   "CSS3",
@@ -170,30 +177,31 @@ function App() {
                 </a>
               </div>
 
-              <div className="social-links">
-                <a
-                  href="https://github.com/"
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="GitHub"
-                >
-                  <Code2 />
-                </a>
+            
+<div className="social-links">
+  <a
+    href="https://github.com/tuyishimejustin24-jpg"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="GitHub"
+  >
+    <FaGithub />
+  </a>
 
-                <a
-                  href="https://www.linkedin.com/"
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="LinkedIn"
-                >
-                  <BriefcaseBusiness />
-                </a>
+  <a
+    href= "https://www.linkedin.com/in/tuyishime-justin-674152442/"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="LinkedIn"
+  >
+    <FaLinkedin />
+  </a>
 
-                <a href="mailto:tuyishimejustin24@gmail.com" aria-label="Email">
-                  <Mail />
-                </a>
-              </div>
-            </div>
+  <a href="mailto:tuyishimejustin24@gmail.com" aria-label="Email">
+    <SiGmail />
+  </a>
+</div>
+</div>
 
             <div className="hero-image-wrapper">
               <div className="hero-image-background"></div>
@@ -223,10 +231,10 @@ function App() {
               <p>A little introduction about who I am and what I do.</p>
             </div>
 
-            <div className="about-content">
-              <div className="about-icon">
-                <Laptop size={42} />
-              </div>
+             <div className="about-content">
+  <SolarSystem />
+
+  <div></div>
 
               <div>
                 <h3>Passionate About Technology</h3>
